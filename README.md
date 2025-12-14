@@ -49,24 +49,24 @@ House Price
 
  Methodology
 
-### 1. Data Collection
+ 1. Data Collection
 
 * Dataset loaded from CSV file
 * Contains numerical and categorical features
 
-### 2. Data Preprocessing
+ 2. Data Preprocessing
 
 * Handling missing values
 * Encoding categorical variables
 * Feature scaling (if required)
 * Splitting data into training and testing sets
 
-### 3. Model Training
+ 3. Model Training
 
 * Linear Regression model trained using training data
 * Learns the relationship between features and house price
 
-### 4. Model Evaluation
+ 4. Model Evaluation
 
 The model is evaluated using regression metrics:
 
@@ -75,44 +75,32 @@ The model is evaluated using regression metrics:
 * Root Mean Squared Error (RMSE)
 * R² Score
 
----
-
-## 📊 Results
+ Results
 
 * The model provides **continuous price predictions**
 * Performs well for linear relationships between features and price
 * Easy to interpret coefficients and understand feature impact
-
----
-
-## ✅ Advantages
+ Advantages
 
 * Simple and easy to understand
 * Fast training and prediction
 * Interpretable results
 * Suitable for small to medium datasets
 * Strong foundation for learning advanced regression techniques
-
----
-
-## ❌ Limitations
+ Limitations
 
 * Assumes linear relationship between features and target
 * Sensitive to outliers
 * Not suitable for highly complex data patterns
 
----
-
-## 🚀 Applications
+ Applications
 
 * Real estate price estimation
 * Property valuation systems
 * Investment decision support
 * Educational machine learning projects
 
----
-
-## 🛠️ Technologies Used
+Technologies Used
 
 * Python
 * Pandas
@@ -120,9 +108,7 @@ The model is evaluated using regression metrics:
 * Matplotlib / Seaborn
 * Scikit-learn
 
----
-
-## ▶️ How to Run the Project
+ How to Run the Project
 
 1. Clone the repository
 2. Install required libraries
@@ -134,9 +120,7 @@ The model is evaluated using regression metrics:
 4. Run the Python script
 5. View prediction results and evaluation metrics
 
----
-
-## 🏁 Conclusion
+ Conclusion
 
 This project demonstrates how **Linear Regression** can be effectively used for **house price prediction**. It serves as an excellent starting point for understanding regression models and real-world predictive analytics before moving to advanced machine learning techniques.
 
@@ -149,5 +133,4 @@ This project demonstrates how **Linear Regression** can be effectively used for 
 * Compare with advanced models like Random Forest
  Author
 
-**Project by:** *[Your Name]*
-**Domain:** Machine Learning / Data Analytics
+
